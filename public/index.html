@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseChat - Real-time Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login">
+    <div class="login-box">
+      <h1>PulseChat</h1>
+      <input type="text" id="username" placeholder="Enter username" maxlength="20">
+      <input type="text" id="room" placeholder="Room name" value="general" maxlength="20">
+      <button onclick="join()">Join Chat</button>
+    </div>
+  </div>
+  
+  <div id="chat" class="hidden">
+    <div class="header">
+      <h2>PulseChat - <span id="roomName"></span></h2>
+      <div class="users">Users: <span id="userCount">0</span></div>
+    </div>
+    <div id="messages"></div>
+    <div id="typing"></div>
+    <div class="input-area">
+      <input type="text" id="message" placeholder="Type a message..." maxlength="500">
+      <button onclick="send()">Send</button>
+    </div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
